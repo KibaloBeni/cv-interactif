@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Kibalo Béni TAGBA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Kibalo Béni TAGBA</h1>
+            <h2>Stage de Développement en Informatique</h2>
+            <div class="contact-info">
+                <p>📧 benitagba@gmail.com</p>
+                <p>📍 Ronchin (59790)</p>
+                <p>📱 07 71 53 29 11</p>
+            </div>
+        </header>
+
+        <div class="search-container">
+            <label for="searchInput" class="sr-only">Rechercher dans le CV</label>
+            <input type="text" id="searchInput" placeholder="Rechercher dans le CV...">
+            <label for="searchField" class="sr-only">Choisir la section</label>
+            <select id="searchField">
+                <option value="all">Tous les champs</option>
+                <option value="diplomes">Diplômes</option>
+                <option value="experiences">Expériences</option>
+                <option value="competences">Compétences</option>
+                <option value="langues">Langues</option>
+                <option value="atouts">Atouts</option>
+                <option value="interets">Centres d'intérêt</option>
+            </select>
+            <button onclick="searchCV()">Rechercher</button>
+        </div>
+
+        <div class="cv-content">
+            <div class="left-column">
+                <section id="langues">
+                    <h3>Langues</h3>
+                    <button onclick="addItem('langues')">➕ Ajouter</button>
+                    <ul>
+                        <li>Français - C2 (langue maternelle)</li>
+                        <li>Anglais - B1 (vocabulaire du quotidien)</li>
+                    </ul>
+                </section>
+
+                <section id="atouts">
+                    <h3>Atouts</h3>
+                    <button onclick="addItem('atouts')">➕ Ajouter</button>
+                    <ul>
+                        <li>Culture générale - Premier prix de génie en herbe au collège et au lycée</li>
+                        <li>Adaptabilité - Je m'adapte rapidement à de nouveaux environnements</li>
+                        <li>Réfléchi - Je prête attention aux éléments avant de décider</li>
+                        <li>Capacité à travailler sous le stress</li>
+                    </ul>
+                </section>
+
+                <section id="interets">
+                    <h3>Centres d'intérêt</h3>
+                    <button onclick="addItem('interets')">➕ Ajouter</button>
+                    <ul>
+                        <li>Lecture - Romans de science-fiction, manga, manhwa</li>
+                        <li>Sport - Basketball et football</li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <section id="diplomes">
+                    <h3>Diplômes et Formations</h3>
+                    <button onclick="addItem('diplomes')">➕ Ajouter</button>
+                    <div class="entry">
+                        <h4>BAC Scientifique mention Bien</h4>
+                        <p class="date">Septembre 2021 - Juillet 2022</p>
+                        <p class="institution">Lycée Scientifique de Lomé, Togo</p>
+                    </div>
+                    <div class="entry">
+                        <h4>BEPC mention Très Bien</h4>
+                        <p class="date">Septembre 2018 - Juin 2019</p>
+                        <p class="institution">Collège Protestant Lomé Agbalepedogan, Togo</p>
+                    </div>
+                </section>
+
+                <section id="experiences">
+                    <h3>Expériences professionnelles</h3>
+                    <button onclick="addItem('experiences')">➕ Ajouter</button>
+                    <div class="entry">
+                        <h4>Employé polyvalent en restauration</h4>
+                        <p class="date">Depuis juin 2023</p>
+                        <p class="institution">Les Halles de Lomme, France</p>
+                        <p class="description">Travail en équipe, gestion des tâches, interaction avec la clientèle.</p>
+                    </div>
+                    <div class="entry">
+                        <h4>Stage d'observation</h4>
+                        <p class="date">Juin 2022 - Octobre 2022</p>
+                        <p class="institution">ECOAT Lomé, Togo</p>
+                        <p class="description">Liaison entre le PDG et l'équipe, gestion de documents, création de tableurs Excel.</p>
+                    </div>
+                    <div class="entry">
+                        <h4>Vendeur</h4>
+                        <p class="date">2018 - 2022</p>
+                        <p class="institution">ESSOWEREO Lomé, Togo</p>
+                        <p class="description">Accueil clients, gestion des ventes, stocks et réclamations.</p>
+                    </div>
+                </section>
+
+                <section id="competences">
+                    <h3>Compétences</h3>
+                    <button onclick="addItem('competences')">➕ Ajouter</button>
+                    <ul>
+                        <li>Gestion de bases de données avec Microsoft Access</li>
+                        <li>Travail en équipe et collaboration</li>
+                        <li>Gestion du temps et organisation</li>
+                        <li>Résolution de problèmes et prise de décision</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
